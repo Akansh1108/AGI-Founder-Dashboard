@@ -1,0 +1,5 @@
+{
+  "name": "AGI Founder Dashboard",
+  "description": "An AI-powered dashboard that ingests business signals and synthesizes a prioritized 30/60/90 day playbook for founders, leveraging the Gemini API for strategic insights.",
+  "requestFramePermissions": []
+}
